@@ -6,4 +6,3 @@
 ![Chatroom Interface](https://raw.githubusercontent.com/austin4mlp/Chat-Application/master/public/images/wiki_readMe/05.jpg)
 ![Media Embedding](https://raw.githubusercontent.com/austin4mlp/Chat-Application/master/public/images/wiki_readMe/09.jpg)
 ![Media Search](https://raw.githubusercontent.com/austin4mlp/Chat-Application/master/public/images/wiki_readMe/07.jpg)
-![Chatroom Info](https://raw.githubusercontent.com/austin4mlp/Chat-Application/master/public/images/wiki_readMe/09.jpg)
