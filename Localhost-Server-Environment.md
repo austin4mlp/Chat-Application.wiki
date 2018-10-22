@@ -1,8 +1,8 @@
-### Libraries and Services Used:
+### Libraries and Services Used in Environment:
 * Graphics Magick
 * NPM
-* NodeJS
 * Grunt
+* NodeJS
 * MongoDB
 
 This project uses npm and grunt to setup the dependencies for this project. Before running the project, make sure you have installed the dependencies using npm and run grunt to minify the files for the project. 
