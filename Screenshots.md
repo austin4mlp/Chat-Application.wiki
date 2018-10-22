@@ -1,6 +1,6 @@
-[test](https://github.com/austin4mlp/Chat-Application/tree/master/public/images)These images can also be found in _public/images/wiki_readMe_
+These images can also be found in _public/images/wiki_readMe_
 
-![Profile Page](https://raw.githubusercontent.com/austin4mlp/Chat-Application/master/public/images/wiki_readMe/01.png)
+[![Profile Page](https://raw.githubusercontent.com/austin4mlp/Chat-Application/master/public/images/wiki_readMe/01.png)](https://raw.githubusercontent.com/austin4mlp/Chat-Application/master/public/images/wiki_readMe/01.png)
 ![Gallery Page](https://raw.githubusercontent.com/austin4mlp/Chat-Application/master/public/images/wiki_readMe/04.png)
 ![Gallery Page](https://raw.githubusercontent.com/austin4mlp/Chat-Application/master/public/images/wiki_readMe/06.png)
 ![Chatroom Listing](https://raw.githubusercontent.com/austin4mlp/Chat-Application/master/public/images/wiki_readMe/10.png)
