@@ -1,4 +1,4 @@
-# Libraries and Services Used:
+### Libraries and Services Used:
 * Graphics Magick
 * NPM
 * NodeJS
