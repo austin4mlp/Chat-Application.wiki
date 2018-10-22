@@ -1,4 +1,4 @@
-These images can also be found in _public/images/wiki_readMe_
+[test](https://github.com/austin4mlp/Chat-Application/tree/master/public/images)These images can also be found in _public/images/wiki_readMe_
 
 ![Profile Page](https://raw.githubusercontent.com/austin4mlp/Chat-Application/master/public/images/wiki_readMe/01.png)
 ![Gallery Page](https://raw.githubusercontent.com/austin4mlp/Chat-Application/master/public/images/wiki_readMe/04.png)
